@@ -1,0 +1,155 @@
+body {
+    display: grid;
+    grid-template-rows: 10% 85% 5%;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', 'Helvetica', 'sans-serif';
+    overflow: hidden;
+}
+
+header {
+    background-color: #232528;
+    color: white;
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+}
+
+#page-container {
+    background-color: #eaf6ff;
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    padding: 20px;
+    max-height: 100%;
+    
+}
+
+#library {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    overflow: hidden;
+}
+
+#info {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    margin: 10px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-self: center;
+    height: 50%;
+    width: 100%;
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+}
+
+#add-sidebar {
+    display: none;
+}
+
+#books-container {
+    width: 80%;
+    height: 85%;
+    max-height: 85%;
+    
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-auto-rows: 40%;
+    background-color: white;
+    border-radius: 10px;
+
+    gap: 20px;
+    justify-self: center;
+    align-self: center;
+
+    overflow-y: scroll;
+    padding: 10px;
+    
+}
+
+.book {
+    width: 10rem;
+    height: 12rem;
+    border-radius: 10px;
+    border: 2px solid #232528;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-evenly;
+    justify-self: center;
+    padding: 10px;
+}
+
+.book > * {
+    
+    display: grid;
+    justify-self: center;
+    align-self: center;
+    
+}
+
+.book-buttons {
+    display: flex;
+    flex-direction: row;
+}
+
+.body-buttons {
+    width: 75px;
+    height: 40px;
+    border-radius: 10px;
+    border-style: none;
+    background-color: #232528;
+    color: white;
+    margin: 5px;
+    
+    
+}
+
+#add-new {
+    display: grid;
+    justify-self: start;
+    background-color: #232528;
+    border-radius: 10px;
+    border: 2px solid white;
+    color: white;
+    width: 115px;
+    height: 40px;
+    align-content: center;
+    align-self: center;
+    margin: 10px;
+}
+
+.titles {
+    display: grid;
+    justify-self: center;
+    align-self: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 10px;
+    gap: 10px;
+    
+}
+
+
+footer {
+    background-color: #232528;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
